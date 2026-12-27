@@ -30,24 +30,27 @@ window.addEventListener('scroll', trackSection, {passive:true});
 window.addEventListener('resize', trackSection);
 trackSection();
 
-const dialog = document.querySelector('dialog');
-const body = dialog.querySelector('.body');
-document.querySelectorAll('.project').forEach(project => {
-  project.addEventListener('click', event => {
-    if (!dialog.showModal || event.metaKey || event.ctrlKey || event.shiftKey) return;
+// Native fragment links also work in new tabs and with JS disabled.
+const projectLinks = document.querySelectorAll('.project');
+function syncProjects() {
+  for (const link of projectLinks) {
+    const target = '#' + link.closest('article').id;
+    const expanded = location.hash === target;
+    link.setAttribute('aria-expanded', String(expanded));
+  }
+  trackSection();
+}
+for (const link of projectLinks) {
+  link.addEventListener('click', event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (link.hash !== location.hash) return;
     event.preventDefault();
-    const details = document.querySelector(project.hash);
-    body.replaceChildren(...[...project.children, project.nextElementSibling, ...details.children]
-      .map(node => node.cloneNode(true)));
-    body.querySelector('h3').id = 'modal-heading';
-    dialog.showModal();
-    dialog.scrollTop = 0;
+    location.hash = link.id;
   });
-});
-dialog.querySelector('button').onclick = () => dialog.close();
-dialog.addEventListener('click', event => {
-  if (event.target === dialog) dialog.close();
-});
+}
+window.addEventListener('hashchange', syncProjects);
+window.addEventListener('pageshow', syncProjects);
+syncProjects();
 
 const copy = document.querySelector('#copy');
 let reset;

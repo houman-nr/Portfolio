@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 405">
+<defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".43" numOctaves="4"/></filter>
+<pattern id="rows" width="10" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><path d="M0 0v4" stroke="#f6e5bb" stroke-width="3" opacity=".4"/></pattern>
+<path id="tree" d="M0 0q-19-3 0-85Q19-3 0 0" fill="#1f392f"/>
+</defs>
+<rect width="640" height="405" fill="#e7e2ca"/>
+<circle cx="427" cy="99" r="48" fill="#f36433"/>
+<path fill="#acb69a" d="M0 80Q96 108 176 85t170 27q88 18 174-15T660 91V405H0"/>
+<path fill="#768f74" d="M0 116q110-31 202 4t197 6Q540 75 640 120v285H0"/>
+<path fill="#3c5a48" d="M0 169q100-78 284-17t356-22v275H0"/>
+<path fill="#c6ca83" d="M0 173Q150 126 391 183T640 169v236H0"/>
+<path fill="#638253" d="M0 184Q105 159 323 183T640 153V405H0"/>
+<path fill="#a9b675" d="M0 208Q133 159 322 199t318-11v217H0"/>
+<path fill="#2d513f" d="M640 178q-100-15-242 21T0 277v128h640"/>
+<path fill="#d0cb89" d="M640 187q-100-15-242 21T0 296v109h640"/>
+<path fill="#56744a" d="M640 203Q463 220 326 267T0 344v61h640"/>
+<path fill="#a5b266" d="M640 213Q463 231 326 278T0 359v46h640"/>
+<path fill="url(#rows)" d="M640 213Q463 231 326 278T0 359v46h640"/>
+<path fill="#254734" d="M0 201q182 4 315 98t325 18v88H0"/>
+<path fill="#74904c" d="M0 215q172 4 311 101t329 19v70H0"/>
+<path fill="#234533" d="M0 283q105-11 300 122H0"/>
+<path fill="#455f3a" d="M0 299q105-11 273 106H0"/>
+<use xlink:href="#tree" x="167" y="195"/><use xlink:href="#tree" x="190" y="198"/>
+<use xlink:href="#tree" transform="translate(207 200) scale(.8)"/>
+<path fill="#f8efd3" d="M224 200v-29l22-19h72v48z"/>
+<path fill="#b9ac8e" d="M265 174h53v26h-53z"/>
+<path fill="#363831" d="M216 175l27-26h65l21 26h-65l-21-21-21 21zm20 25v-18h12v18m32-19h9v10h-9m18-10h9v10h-9"/>
+<use xlink:href="#tree" transform="translate(336 200) scale(.72)"/>
+<rect width="640" height="405" filter="url(#grain)" opacity=".4" style="mix-blend-mode:overlay"/>
+</svg>

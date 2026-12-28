@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 405">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".57" numOctaves="3"/></filter>
+    <pattern id="paper" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.25" fill="#705127" opacity=".27"/>
+    </pattern>
+    <pattern id="barcode" width="57" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0v48m8-48v48m4-48v48m29-48v48m9-48v48" stroke="#26251f" stroke-width="2"/>
+      <path d="M18 0v48m15-48v48m21-48v48" stroke="#26251f" stroke-width="4"/>
+      <path d="M26 0v48m19-48v48" stroke="#26251f" stroke-width="6"/>
+    </pattern>
+    <path id="receipt" d="M0-120H266V362l-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7-7-7-7 7Z"/>
+    <path id="tag" d="M-91-86-44-142H44L91-86V132H-91Z"/>
+  </defs>
+  <rect width="640" height="405" fill="#eaba66"/>
+  <rect width="640" height="405" fill="url(#paper)"/>
+  <g transform="translate(68 34) rotate(-13)">
+    <use xlink:href="#receipt" fill="#744222" opacity=".52" x="14" y="13"/>
+    <use xlink:href="#receipt" fill="#fff5da"/>
+    <g stroke="#463e2e" fill="none">
+      <path d="M28 34h210m-210 85h210m-210 128h210" stroke-width="2.5" stroke-dasharray="6 5"/>
+      <path d="M28 55h86m71 0h53M28 77h124m51 0h35M28 99h70m91 0h49" stroke-width="8"/>
+      <path d="M27 225h212" stroke-width="3"/>
+    </g>
+    <path d="M32 224v-35h21v35m9 0v-56h21v56m9 0v-40h21v40m9 0v-63h21v63m9 0v-44h21v44m9 0v-69h21v69m9 0v-87h21v87" fill="#295648"/>
+    <path d="M212 224v-87h21v87" fill="#ed5528"/>
+    <rect x="28" y="276" width="210" height="50" fill="url(#barcode)"/>
+  </g>
+  <g transform="translate(455 220) rotate(19)">
+    <use xlink:href="#tag" x="18" y="9" fill="#6e3421" opacity=".45"/>
+    <use xlink:href="#tag" fill="#f35b30"/>
+    <path d="M-80-81-38-131H38L80-81V121H-80Z" fill="none" stroke="#9e3823" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <circle cy="-96" r="20" fill="#ffe1a6"/>
+    <circle cy="-96" r="12" fill="#452f24"/>
+    <g fill="none" stroke="#252520" stroke-width="16">
+      <circle cx="-31" cy="-19" r="22"/><circle cx="31" cy="59" r="22"/>
+      <path d="M-41 88 41-48"/>
+    </g>
+  </g>
+  <path d="M484 131C418 39 527-25 575 30S616 102 544 85C503 74 488 107 484 131" fill="none" stroke="#513929" stroke-width="5"/>
+  <rect width="640" height="405" filter="url(#grain)" opacity=".51" style="mix-blend-mode:overlay"/>
+</svg>

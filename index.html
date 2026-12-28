@@ -6,8 +6,10 @@
   <meta name="description" content="Mohammad Norasteh, a computer engineer in Tehran. Explore selected Python, computer vision and language research projects, experience and résumé.">
   <title>Mohammad Norasteh — Computer Engineer</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=projects-1">
+  <link rel="stylesheet" href="demos/view.css">
+  <script defer src="demos/view.js"></script>
+  <script defer src="app.js?v=projects-1"></script>
 </head>
 <body id="top">
 <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -57,51 +59,110 @@
   <section id="projects">
     <div class="heading"><h2>Selected projects<span>.</span></h2><a class="link" href="https://github.com/houman-nr">GitHub profile <svg><use href="#out"/></svg></a></div>
     <div class="projects">
-      <article id="traffic">
-        <a class="project" id="card-traffic" href="#traffic" aria-controls="details-traffic">
-          <div class="cover"><img src="traffic.svg" alt="Illustration of highway traffic with vehicle detection boxes"></div>
-          <div class="meta">Computer vision <b>/</b> 2024</div>
-          <h3>Vehicle classification <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
+      <article>
+        <a class="project" id="card-transfermarkt" href="#transfermarkt" aria-controls="transfermarkt" aria-labelledby="name-transfermarkt">
+          <div class="cover"><img src="transfermarkt.svg" alt="Tactical diagram on a football pitch" loading="lazy" width="640" height="405"></div>
+          <div class="meta">Sports analytics <b>/</b> 2023</div>
+          <h3 id="name-transfermarkt">Transfermarkt <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
         </a>
-        <p>Identifying vehicle types in highway video with YOLOv8.</p>
-        <div class="detail" id="details-traffic">
-          <h4>How it works</h4>
-          <p>I built a video pipeline to classify vehicles in highway footage. It processes frames with YOLOv8, which locates vehicles and assigns a class to each detection.</p>
-          <p>The distinction between a car and a truck matters when studying traffic patterns. The illustration shows how a class label can be paired with a vehicle’s position in a frame.</p>
-          <small>The cover is an illustration of the method.</small>
-          <a class="collapse" href="#card-traffic">Close details <svg aria-hidden="true"><use href="#down"/></svg></a>
+        <p>Compare 147 clubs and explore top scorers and playmakers across seven seasons.</p>
+        <div class="detail" id="transfermarkt" tabindex="-1" role="region" aria-labelledby="title-transfermarkt">
+          <div class="detail-bar"><span>Interactive analysis</span><a class="collapse" href="#card-transfermarkt">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+          <h4 id="title-transfermarkt">Transfermarkt<span>.</span></h4>
+          <p class="detail-intro">Our team studied player and club performance using Transfermarkt data. Pick two clubs to compare their points per match, then move the season slider to update the standings and player rankings.</p>
+          <div class="demo" data-demo="transfermarkt">
+            <noscript>Enable JavaScript to view this project here, or explore the source on GitHub.</noscript>
+          </div>
+          <div class="detail-end"><a class="link" href="https://github.com/houman-nr/Transfermarket-project">Project on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a class="collapse" href="#card-transfermarkt">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
         </div>
       </article>
-      <article id="language">
-        <a class="project" id="card-language" href="#language" aria-controls="details-language">
-          <div class="cover"><img src="language.svg" alt="Illustrated word relationships in a sentence"></div>
+      <article>
+        <a class="project" id="card-language" href="#language" aria-controls="language" aria-labelledby="name-language">
+          <div class="cover"><img src="language.svg" alt="Illustrated word relationships in a sentence" loading="lazy" width="640" height="405"></div>
           <div class="meta">NLP research <b>/</b> 2025</div>
-          <h3>Opinion role labeling <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
+          <h3 id="name-language">Opinion roles <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
         </a>
-        <p>Using semantic roles to learn who expresses an opinion and what it’s about.</p>
-        <div class="detail" id="details-language">
-          <h4>Research question</h4>
-          <p>In “Sara likes the design,” Sara holds the opinion and the design is its target. Can examples of who did what to whom help a model learn these roles with less opinion data?</p>
-          <p>I co-authored a study that describes how we extracted 97,169 predicate–argument instances from OntoNotes 5.0 and adapted them for opinion role labeling.</p>
-          <h4>Preprint</h4>
-          <p>From Semantic Roles to Opinion Roles: SRL Data Extraction for Multi-Task and Transfer Learning in Low-Resource ORL</p>
-          <a class="link" href="https://arxiv.org/abs/2511.08537">Read on arXiv <svg><use href="#out"/></svg></a>
-          <a class="collapse" href="#card-language">Close details <svg aria-hidden="true"><use href="#down"/></svg></a>
+        <p>Can semantic roles help a model learn who holds an opinion and what it’s about?</p>
+        <div class="detail" id="language" tabindex="-1" role="region" aria-labelledby="title-language">
+          <div class="detail-bar"><span>Research report</span><a class="collapse" href="#card-language">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+          <h4 id="title-language">Opinion roles<span>.</span></h4>
+          <p class="detail-intro">In “Sara likes the design,” Sara holds the opinion and the design is its target. Our team studied whether semantic role examples can help FLAN-T5 Small identify both roles when labeled opinion data is scarce.</p>
+          <div class="demo" data-demo="opinion">
+            <noscript>Enable JavaScript to view this project here, or explore the source on GitHub.</noscript>
+          </div>
+          <div class="related"><h5>Related preprint</h5>
+            <p>I co-authored a study describing how we extracted 97,169 predicate–argument instances from OntoNotes 5.0 and adapted them for opinion role labeling.</p>
+            <a class="link" href="https://arxiv.org/abs/2511.08537">From Semantic Roles to Opinion Roles on arXiv <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+          <div class="detail-end"><a class="link" href="https://github.com/houman-nr/Generative-SRL-for-ORL">Project on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a class="collapse" href="#card-language">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
         </div>
       </article>
-      <article id="rice">
-        <a class="project" id="card-rice" href="#rice" aria-controls="details-rice">
-          <div class="cover"><img src="rice.svg" alt="Illustrated terraced rice fields"></div>
+      <article>
+        <a class="project" id="card-stepper-motors" href="#stepper-motors" aria-controls="stepper-motors" aria-labelledby="name-stepper-motors">
+          <div class="cover"><img src="motors.svg" alt="Stepper motor with its drive shaft and connecting wires" loading="lazy" width="640" height="405"></div>
+          <div class="meta">Embedded systems <b>/</b> 2023</div>
+          <h3 id="name-stepper-motors">Stepper motors <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
+        </a>
+        <p>Run my ATmega32 assembly program and inspect each signal sent to a motor.</p>
+        <div class="detail" id="stepper-motors" tabindex="-1" role="region" aria-labelledby="title-stepper-motors">
+          <div class="detail-bar"><span>Firmware emulation</span><a class="collapse" href="#card-stepper-motors">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+          <h4 id="title-stepper-motors">Stepper motors<span>.</span></h4>
+          <p class="detail-intro">I wrote an assembly program to drive three stepper motors with different step limits. Choose a port and a direction or use a saved input. Run the compiled program or advance one output at a time.</p>
+          <div class="demo" data-demo="motors">
+            <noscript>Enable JavaScript to view this project here, or explore the source on GitHub.</noscript>
+          </div>
+          <div class="detail-end"><a class="link" href="https://github.com/houman-nr/MICROPROCSSOR">Project on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a class="collapse" href="#card-stepper-motors">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+        </div>
+      </article>
+      <article>
+        <a class="project" id="card-superstore" href="#superstore" aria-controls="superstore" aria-labelledby="name-superstore">
+          <div class="cover"><img src="superstore.svg" alt="Illustrated shopping receipt and retail goods" loading="lazy" width="640" height="405"></div>
+          <div class="meta">Data analysis <b>/</b> 2023</div>
+          <h3 id="name-superstore">Superstore <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
+        </a>
+        <p>Explore reported sales and profit by discount, market and return status.</p>
+        <div class="detail" id="superstore" tabindex="-1" role="region" aria-labelledby="title-superstore">
+          <div class="detail-bar"><span>Interactive analysis</span><a class="collapse" href="#card-superstore">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+          <h4 id="title-superstore">Superstore<span>.</span></h4>
+          <p class="detail-intro">Our team built a sales data warehouse and a Power BI dashboard. Explore 49,670 sales lines by market, category and year. Switch the order filter to see how returns change the totals.</p>
+          <div class="demo" data-demo="superstore">
+            <noscript>Enable JavaScript to view this project here, or explore the source on GitHub.</noscript>
+          </div>
+          <div class="detail-end"><a class="link" href="https://github.com/houman-nr/Superstore">Project on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a class="collapse" href="#card-superstore">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+        </div>
+      </article>
+      <article>
+        <a class="project" id="card-traffic" href="#traffic" aria-controls="traffic" aria-labelledby="name-traffic">
+          <div class="cover"><img src="traffic.svg" alt="Illustration of highway traffic with vehicle detection boxes" loading="lazy" width="640" height="405"></div>
+          <div class="meta">Computer vision <b>/</b> 2024</div>
+          <h3 id="name-traffic">Vehicle detection <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
+        </a>
+        <p>Detecting cars, buses and trucks in highway footage with YOLOv8.</p>
+        <div class="detail" id="traffic" tabindex="-1" role="region" aria-labelledby="title-traffic">
+          <div class="detail-bar"><span>Validation report</span><a class="collapse" href="#card-traffic">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+          <h4 id="title-traffic">Vehicle detection<span>.</span></h4>
+          <p class="detail-intro">I built a pipeline that locates and classifies vehicles in video frames. Explore the saved YOLOv8n validation results by epoch and compare them with the best checkpoint evaluated on 25 images.</p>
+          <div class="demo" data-demo="vision">
+            <noscript>Enable JavaScript to view this project here, or explore the source on GitHub.</noscript>
+          </div>
+          <div class="detail-end"><a class="link" href="https://github.com/houman-nr/vigilant-umbrella">Project on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a class="collapse" href="#card-traffic">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+        </div>
+      </article>
+      <article>
+        <a class="project" id="card-rice" href="#rice" aria-controls="rice" aria-labelledby="name-rice">
+          <div class="cover"><img src="rice.svg" alt="Illustrated terraced rice fields" loading="lazy" width="640" height="405"></div>
           <div class="meta">Web development <b>/</b> 2024</div>
-          <h3>Rice marketplace <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
+          <h3 id="name-rice">Rice marketplace <svg class="toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><path d="M12 4v16"/></svg></h3>
         </a>
         <p>A Django marketplace connecting rice farmers directly with buyers.</p>
-        <div class="detail" id="details-rice">
-          <h4>Building a direct sales channel</h4>
-          <p>For my bachelor’s project at the University of Guilan, I built a platform where rice growers could list their products and sell directly to buyers. The aim was to make the origin of each product clearer.</p>
-          <h4>My work</h4>
-          <p>I developed the backend in Python with Django and used its object-relational mapper to manage the database and retrieve product listings.</p>
-          <a class="collapse" href="#card-rice">Close details <svg aria-hidden="true"><use href="#down"/></svg></a>
+        <div class="detail" id="rice" tabindex="-1" role="region" aria-labelledby="title-rice">
+          <div class="detail-bar"><span>Bachelor’s project</span><a class="collapse" href="#card-rice">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+          <h4 id="title-rice">Rice marketplace<span>.</span></h4>
+          <p class="detail-intro">For my bachelor’s project at the University of Guilan, I built a platform where rice growers could list their products and sell directly to buyers. The aim was to make the origin of each product clearer.</p>
+          <div class="related"><h5>My work</h5>
+            <p>I developed the backend in Python with Django and used its object-relational mapper to manage the database and retrieve product listings.</p>
+          </div>
+          <div class="detail-end"><a class="link" href="https://github.com/houman-nr/Industrial_hub">Project on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a><a class="collapse" href="#card-rice">Close details <svg aria-hidden="true"><use href="#down"/></svg></a></div>
         </div>
       </article>
     </div>

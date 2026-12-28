@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 405">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3"/></filter>
+    <pattern id="turf" width="172" height="100" patternUnits="userSpaceOnUse">
+      <rect width="86" height="100" fill="#c5d98d" opacity=".11"/>
+    </pattern>
+    <g id="player">
+      <circle cx="4" cy="7" r="20" fill="#123d32" opacity=".7"/>
+      <circle r="20" stroke="#1b312b" stroke-width="2.5"/>
+      <circle r="11" fill="none" stroke="#172f29" stroke-width="2"/>
+    </g>
+    <g id="panel" fill="#1e2523">
+      <path d="M0-24V-51M0-51L-22-62-15-79H15L22-62Z" stroke="#1e2523" stroke-width="2"/>
+      <path d="M22-62Q36-53 53-38" fill="none" stroke="#1e2523" stroke-width="2"/>
+    </g>
+    <clipPath id="leather"><circle r="70"/></clipPath>
+  </defs>
+  <rect width="640" height="405" fill="#23634f"/>
+  <g transform="rotate(18 320 203)">
+    <rect x="-100" y="-180" width="840" height="770" fill="url(#turf)"/>
+    <g stroke="#d7e8ba" stroke-width="4" opacity=".8" fill="none">
+      <path d="M344-165V560M-50 37H79V367H-50M-50 123H8V281H-50M79 127A100 100 0 0 1 79 277"/>
+      <circle cx="344" cy="202" r="146"/>
+      <circle cx="344" cy="202" r="5" fill="#d7e8ba"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#ffefd0" stroke-width="3.5">
+    <path d="M112 306Q135 215 198 139M237 126Q302 134 334 151" stroke-dasharray="10 9"/>
+    <path d="M504 315Q537 242 511 162" stroke-dasharray="10 9"/>
+    <path d="M470 129Q529 74 588 57" stroke-dasharray="10 9"/>
+  </g>
+  <path d="M201 132l-5 25-16-13zM509 153l-3 27 19-7zM597 54l-26-3 6 19z" fill="#ffefd0"/>
+  <g fill="#ff6938">
+    <use xlink:href="#player" x="106" y="333"/>
+    <use xlink:href="#player" x="213" y="119"/>
+    <use xlink:href="#player" x="493" y="340"/>
+  </g>
+  <g fill="#ffefd0">
+    <use xlink:href="#player" x="78" y="103"/>
+    <use xlink:href="#player" x="254" y="276"/>
+    <use xlink:href="#player" x="364" y="370"/>
+    <use xlink:href="#player" x="595" y="218"/>
+  </g>
+  <circle cx="417" cy="196" r="71" fill="#132f29" opacity=".73"/>
+  <g transform="translate(405 176) rotate(19)">
+    <circle r="70" fill="#fff5da" stroke="#1e2523" stroke-width="5"/>
+    <g clip-path="url(#leather)">
+      <path fill="#1e2523" d="M0-25 23-8 14 20H-14L-23-8Z"/>
+      <use xlink:href="#panel"/><use xlink:href="#panel" transform="rotate(72)"/>
+      <use xlink:href="#panel" transform="rotate(144)"/><use xlink:href="#panel" transform="rotate(216)"/>
+      <use xlink:href="#panel" transform="rotate(288)"/>
+      <path d="M46-54A70 70 0 0 1-59 32Q28 51 46-54" fill="#192d24" opacity=".19"/>
+    </g>
+  </g>
+  <rect width="640" height="405" filter="url(#grain)" opacity=".55" style="mix-blend-mode:overlay"/>
+</svg>

@@ -33,9 +33,10 @@ trackSection();
 // Native fragment links also work in new tabs and with JS disabled.
 const projectLinks = document.querySelectorAll('.project');
 function syncProjects() {
+  const panel = document.querySelector('.detail:target');
+  projectDemos.show(panel?.querySelector('.demo'));
   for (const link of projectLinks) {
-    const target = '#' + link.closest('article').id;
-    const expanded = location.hash === target;
+    const expanded = link.hash === location.hash;
     link.setAttribute('aria-expanded', String(expanded));
   }
   trackSection();

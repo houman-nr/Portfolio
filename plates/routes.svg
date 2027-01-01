@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 205" fill="none" stroke-linejoin="round">
+  <defs>
+    <pattern id="grid" width="36" height="20" patternUnits="userSpaceOnUse"><path d="M0 10 18 0 36 10 18 20Z" stroke="#173029" stroke-width=".65"/></pattern>
+    <g id="hop" stroke="#51cf96" fill="#09261b">
+      <path d="m-16-5 16-9 16 9V4l-16 9-16-9z"/><path d="M-16-5 0 4 16-5 0-14z" fill="#12462e"/>
+      <path d="M0 4v9M-7-5H7M0 0v-10" stroke="#baff64"/>
+    </g>
+    <g id="port" stroke="#51cf96"><path fill="#153529" d="m-6 0 6-3.5L6 0 0 3.5Z"/><path d="M0 0v-12" stroke-dasharray="2 2"/><rect x="-2" y="-14" width="4" height="4" fill="#baff64" stroke="none"/></g>
+  </defs>
+  <path fill="url(#grid)" opacity=".85" d="m4 100 146-85 148 85-148 84z"/>
+  <path stroke="#2d7857" stroke-width="1.4" d="m35 92 76-43 60 34 48-27 54 31-65 38-56 32-63-36 82-38M89 121 35 92M89 121l119 4M111 49l97 76M73 157l16-36"/>
+  <path d="m35 92 54 29 82-38 37 42 65-38" stroke="#baff64" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <path d="M34 89Q112-29 171 83M171 83q62-70 102 4M89 121Q114 29 208 125" stroke="#51cf96" stroke-dasharray="2 4"/>
+  <use xlink:href="#port" x="35" y="92"/><use xlink:href="#port" x="111" y="49"/><use xlink:href="#port" x="219" y="56"/><use xlink:href="#port" x="273" y="87"/>
+  <use xlink:href="#port" x="152" y="157"/><use xlink:href="#port" x="73" y="157"/>
+  <use xlink:href="#hop" x="89" y="121"/><use xlink:href="#hop" x="208" y="125"/>
+  <ellipse cx="171" cy="83" rx="32" ry="17" stroke="#6ab476" stroke-dasharray="4 5"/>
+  <use xlink:href="#hop" transform="translate(171 83) scale(1.35)"/>
+  <g fill="#baff64"><circle cx="130" cy="102" r="2.5"/><circle cx="241" cy="106" r="2.5"/><circle cx="69" cy="110" r="2.5"/></g>
+</svg>

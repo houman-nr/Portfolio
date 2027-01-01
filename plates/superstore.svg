@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 112" fill="none">
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5">
+      <path d="M0 5 5 0M-1 1l2-2m3 7 2-2" stroke="#51cf96" opacity=".6" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <path stroke="#295046" stroke-dasharray="2 3" d="M22 20h140M22 38h140M22 56h140M22 74h140M38 12v80m27-80v80m27-80v80m27-80v80m27-80v80"/>
+  <path stroke="#51cf96" stroke-width="1.2" d="M22 12v80h143M18 20h4m-4 18h4m-4 18h4m-4 18h4m16 18v5m27-5v5m27-5v5m27-5v5m27-5v5"/>
+  <path stroke="#51cf96" stroke-width="1.3" fill="url(#hatch)" d="M30 91V72h16v19m11 0V54h16v37m11 0V62h16v29m11 0V31h16v60m11 0V18h16v73"/>
+  <path stroke="#baff64" stroke-width="2.1" d="m38 29 27 9 27-13 27 25 27 15"/>
+  <g fill="#baff64">
+    <circle cx="38" cy="29" r="3.8"/><circle cx="65" cy="38" r="3.8"/><circle cx="92" cy="25" r="3.8"/>
+    <circle cx="119" cy="50" r="3.8"/><circle cx="146" cy="65" r="3.8"/>
+  </g>
+  <circle cx="146" cy="65" r="8" stroke="#baff64" stroke-width="1.2"/>
+  <path stroke="#295046" stroke-width="1.4" d="M34 101h8m19 0h8m19 0h8m19 0h8m19 0h8"/>
+</svg>

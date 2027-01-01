@@ -15,7 +15,7 @@ const projectDemos = (() => {
     if (!scripts.has(name)) {
       const file = new Promise((resolve, reject) => {
         const script = document.createElement('script');
-        script.src = 'demos/' + name + '.js';
+        script.src = 'demos/' + name + '.js?v=net1';
         script.onload = resolve;
         script.onerror = () => {
           scripts.delete(name);
@@ -78,7 +78,7 @@ const projectDemos = (() => {
     const fmt=(n,d=0)=>n==null?'—':n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
     const pct=(n,d=1)=>n==null?'—':fmt(n*100,d)+'%';
     const escapeHTML=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-    const palette=['#bd3c15','#256151','#3f5b98'];
+    const palette=['#baff64','#5cd9f4','#3f5b98'];
 
 
     function shell(controls,body,sources,context){
@@ -115,20 +115,20 @@ const projectDemos = (() => {
       const divisions=max===3?3:4;
       for(let i=0;i<=divisions;i++){
         const v=i*max/divisions;
-        s+=`<path d="M48 ${y(v)} H${w-26}" stroke="#deded6" /><text x="40" y="${y(v)+4}" text-anchor="end">${max===1?fmt(v,2):fmt(v,1)}</text>`;
+        s+=`<path d="M48 ${y(v)} H${w-26}" stroke="#294137" /><text x="40" y="${y(v)+4}" text-anchor="end">${max===1?fmt(v,2):fmt(v,1)}</text>`;
       }
       const tickIndexes=labels.length===7?(narrow?[0,2,4,6]:[0,1,2,3,4,5,6]):[0,...[.25,.5,.75].map(p=>Math.round((labels.length-1)*p)),labels.length-1];
       for(const i of new Set(tickIndexes)){
         s+=`<text x="${x(i)}" y="${h-8}" text-anchor="middle">${labels[i]}</text>`;
       }
-      s+=`<path d="M${x(selected)} 10 V${h-36}" stroke="#7b7f77" stroke-dasharray="3 4"/>`;
+      s+=`<path d="M${x(selected)} 10 V${h-36}" stroke="#91aa93" stroke-dasharray="3 4"/>`;
       series.forEach(({values},j)=>{
         let path='',dots='';
         values.forEach((v,i)=>{
           if(v==null)return;
           path+=(values[i-1]==null?'M':'L')+x(i)+' '+y(v)+' ';
           if(i===selected||labels.length<10||values[i-1]==null||values[i+1]==null){
-            dots+=`<circle cx="${x(i)}" cy="${y(v)}" r="${i===selected?5.4:3}" fill="${palette[j]}" stroke="white" stroke-width="1.2"/>`;
+            dots+=`<circle cx="${x(i)}" cy="${y(v)}" r="${i===selected?5.4:3}" fill="${palette[j]}" stroke="#0d1513" stroke-width="1.2"/>`;
           }
         });
         s+=`<path d="${path}" fill="none" stroke="${palette[j]}" stroke-linejoin="round" stroke-width="2.6"/>${dots}`;

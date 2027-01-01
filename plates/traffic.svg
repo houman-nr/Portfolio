@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 112" fill="none">
+  <defs>
+    <g id="vehicle" stroke="#51cf96" stroke-width="1.4">
+      <rect x="-11" y="-20" width="22" height="40" rx="5" fill="#51cf96" fill-opacity=".1"/>
+      <path d="M-8-10Q0-14 8-10L6-4H-6Zm0 24 2-5H6l2 5q-8 3-16 0Z" fill="#51cf96" fill-opacity=".65"/>
+      <path d="M-8-5v13M8-5v13M-12-7h-3m27 0h3"/>
+    </g>
+    <path id="corners" stroke="#baff64" stroke-width="2" d="M-23-17v-10h10m26 0h10v10m0 34v10H13m-26 0h-10V17"/>
+  </defs>
+  <path stroke="#295046" stroke-width="1.6" d="m22 101 49-90m-54 90 49-90m42 90 49-90m-44 90 49-90"/>
+  <path stroke="#51cf96" stroke-width="1.6" stroke-dasharray="8 8" d="m65 101 49-90"/>
+  <g transform="translate(60 69)">
+    <use href="#vehicle" transform="rotate(28)"/>
+    <use href="#corners"/>
+    <path stroke="#baff64" stroke-width="2.3" d="M-23-32h15m3 0h4"/>
+  </g>
+  <g transform="translate(120 43) scale(.86)">
+    <use href="#vehicle" transform="rotate(28)"/>
+    <use href="#corners"/>
+    <path stroke="#baff64" stroke-width="2.3" d="M-23-32h15m3 0h4"/>
+  </g>
+  <path stroke="#295046" stroke-width="1.15" d="M15 28h10m-5-5v10m129 48h10m-5-5v10M88 51h4m-2-2v4"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205" fill="none" stroke-linejoin="round">
+  <defs>
+    <g id="pair" stroke-width="1.1">
+      <path stroke="#51cf96" d="M0 1h3v-1h4v1h3v8H0zM13 1h3v-1h4v1h3v8H13z"/>
+      <path stroke="#295046" d="M2 5v3m2-3v3m2-3v3m2-3v3m7-3v3m2-3v3m2-3v3m2-3v3"/>
+      <path stroke="#51cf96" d="M0 12h3m10 0h3"/>
+    </g>
+    <g id="vent" stroke="#295046" stroke-width="2">
+      <path d="M0 0v12M4 0v12M8 0v12m4-12v12m4-12v12m4-12v12m4-12v12m4-12v12m4-12v12"/>
+    </g>
+    <g id="switch">
+      <g transform="matrix(1 .31 0 1 44 48)">
+        <path stroke="#51cf96" fill="#295046" fill-opacity=".16" stroke-width="1.35" d="M0 0h140v27H0z"/>
+        <path stroke="#295046" d="M5 0v27m108-27v27m22-27v27"/>
+        <use href="#pair" x="10" y="7"/><use href="#pair" x="36" y="7"/>
+        <use href="#pair" x="62" y="7"/><use href="#pair" x="88" y="7"/>
+        <path stroke="#51cf96" stroke-width="1.5" d="M118 8h3m3 0h3m-9 5h3m3 0h3m-9 5h3m3 0h3"/>
+        <path stroke="#baff64" stroke-width="2.2" d="M118 8h3m3 5h3M23 19h3m36 0h3"/>
+        <path stroke="#295046" d="M0 27h140v3H0z"/>
+      </g>
+      <g transform="matrix(1 -.45 0 1 184 91.4)">
+        <path stroke="#51cf96" stroke-width="1.3" d="M0 0h70v27H0z"/>
+        <use href="#vent" x="21" y="7"/>
+        <path stroke="#295046" d="M0 27h70v3H0zM6 0v27"/>
+        <circle cx="12" cy="14" r="1.5" stroke="#51cf96"/>
+        <circle cx="62" cy="14" r="1.5" stroke="#51cf96"/>
+      </g>
+    </g>
+    <g id="plug">
+      <path stroke="#baff64" stroke-width="1.25" fill="#295046" d="m-1-4 6 2v6l-6 3-7-2v-6z"/>
+      <path stroke="#baff64" d="m-8-1 7 2 6-3m-6 3v6"/>
+    </g>
+    <path id="cord" d="M66 69C9 82 8 154 38 144L65 132"/>
+    <path id="link" d="M92 75C72 85 77 96 82 101S98 117 118 111"/>
+  </defs>
+  <path stroke="#295046" stroke-width="1.1" stroke-dasharray="3 4" d="M12 38 279 121M83 198 286 106M21 91 173 9M117 11l156 49M33 137l147 46 89-40M184 170v24"/>
+  <path stroke="#295046" d="M15 50h12m-6-6v12m248 70h12m-6-6v12M118 11V5m-3 3h6M22 157h12m-6-6v12"/>
+  <g transform="matrix(1 .31 1 -.45 44 48)">
+    <path fill="#295046" fill-opacity=".14" stroke="#51cf96" stroke-width="1.7" d="M0 0h140v70H0z"/>
+    <path stroke="#295046" d="M0 6h140M0 63h140M7 6v57M133 6v57"/>
+    <use href="#vent" x="76" y="19"/><use href="#vent" x="76" y="36"/>
+    <path stroke="#51cf96" stroke-width="1.8" d="M18 25h38M18 31h30M18 37h15"/>
+  </g>
+  <use href="#switch" y="64"/><use href="#switch" y="32"/><use href="#switch"/>
+  <path stroke="#51cf96" stroke-width="1.15" d="m184 123.4 70-31.5v-5m-70 68.5 70-31.5v-5"/>
+  <use href="#plug" x="72" y="67"/><use href="#plug" x="72" y="131"/>
+  <use href="#plug" x="98" y="74"/><use href="#plug" x="124" y="109"/>
+  <g stroke="#295046" stroke-width="5" stroke-linecap="round">
+    <use href="#cord"/><use href="#link"/>
+  </g>
+  <g stroke="#baff64" stroke-width="2" stroke-linecap="round">
+    <use href="#cord"/><use href="#link"/>
+  </g>
+  <path stroke="#51cf96" stroke-width="1.8" d="M126 140c-15 3-26 14-22 24s26 13 37-12l8-6"/>
+</svg>

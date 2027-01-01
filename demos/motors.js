@@ -57,13 +57,13 @@ projectDemos.register('motors', function ({view, el, shell, select, metrics, fmt
     select('direction','Direction',[['1','Forward'],['-1','Reverse']]),
     `<div class="motor"><div class="panel">
     <svg class="dial" viewBox="0 0 300 290" role="img" aria-label="Step counter and active motor phase">
-    <circle cx="150" cy="145" r="115" fill="#faf9f5" stroke="#deded6"/>
-    <circle cx="150" cy="145" r="90" fill="none" stroke="#deded6" stroke-width="8"/>
-    <circle id="progress" cx="150" cy="145" r="90" fill="none" stroke="#fa5529" stroke-width="8" pathLength="100" transform="rotate(-90 150 145)" />
+    <circle cx="150" cy="145" r="115" fill="#101d17" stroke="#2a4535"/>
+    <circle cx="150" cy="145" r="90" fill="none" stroke="#2a4535" stroke-width="8"/>
+    <circle id="progress" cx="150" cy="145" r="90" fill="none" stroke="#baff64" stroke-width="8" pathLength="100" transform="rotate(-90 150 145)" />
     <g id="ticks"></g>
-    <text id="count" x="150" y="146" font-size="54" text-anchor="middle" font-weight="800" fill="#191a1a"></text>
-    <text x="150" y="170" class="dial-label" fill="#555852" text-anchor="middle">Steps sent</text>
-    <text id="phase" x="150" y="193" font-size="13" fill="#555852" text-anchor="middle"></text>
+    <text id="count" x="150" y="146" font-size="54" text-anchor="middle" font-weight="800" fill="#e8f7ec"></text>
+    <text x="150" y="170" class="dial-label" fill="#a7beb1" text-anchor="middle">Steps sent</text>
+    <text id="phase" x="150" y="193" font-size="13" fill="#a7beb1" text-anchor="middle"></text>
     </svg>
     <div class="label" id="bit-label"></div><div class="bits" id="bits"></div></div>
     <div class="panel alt"><h5>Last four port writes</h5><p id="order"></p>${slider('steps','Requested steps',1,63,12)}
@@ -85,7 +85,7 @@ projectDemos.register('motors', function ({view, el, shell, select, metrics, fmt
     el('count').textContent=done;
     el('phase').textContent=done?'Output 0x0'+word:'Ready';
     el('progress').setAttribute('stroke-dasharray',(done/limit*100)+' 100');
-    el('ticks').innerHTML=Array.from({length:limit},(_,i)=>`<path d="M150 40v9" stroke-width="2.5" stroke="${i<done?'#b43917':'#a9aaa4'}" transform="rotate(${360*i/limit} 150 145)"/>`).join('');
+    el('ticks').innerHTML=Array.from({length:limit},(_,i)=>`<path d="M150 40v9" stroke-width="2.5" stroke="${i<done?'#baff64':'#496451'}" transform="rotate(${360*i/limit} 150 145)"/>`).join('');
     el('run').textContent=timer!==null?'Pause':machine.done?'Replay':done?'Resume':'Run';
     el('one').disabled=timer!==null||machine.done;
     const capped=machine.requested>limit?'Capped at '+limit+' steps. ':'';
